@@ -1,0 +1,31 @@
+html<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercício 3 - Calculadora</title>
+</head>
+<body>
+
+  <script>
+    var numero1 = prompt("Digite o primeiro número:")
+    var numero2 = prompt("Digite o segundo número:")
+    var operacao = prompt("Qual operação você quer fazer? ( + - * / )")
+
+    numero1 = Number(numero1)
+    numero2 = Number(numero2)
+
+    if (operacao == "+") {
+      alert(numero1 + " + " + numero2 + " = " + (numero1 + numero2))
+    } else if (operacao == "-") {
+      alert(numero1 + " - " + numero2 + " = " + (numero1 - numero2))
+    } else if (operacao == "*") {
+      alert(numero1 + " * " + numero2 + " = " + (numero1 * numero2))
+    } else if (operacao == "/") {
+      alert(numero1 + " / " + numero2 + " = " + (numero1 / numero2))
+    } else {
+      alert("Operação inválida! Use apenas +, -, * ou /")
+    }
+  </script>
+
+</body>
+</html>
